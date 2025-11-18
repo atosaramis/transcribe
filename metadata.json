@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Media Analyst",
+  "description": "Upload audio or video files to transcribe content and extract specific information using the Gemini API.",
+  "requestFramePermissions": []
+}
